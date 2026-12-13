@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/DOC-CLICK/static/css/main.150a839b.css",
+    "main.js": "/DOC-CLICK/static/js/main.24d74b36.js",
+    "index.html": "/DOC-CLICK/index.html",
+    "main.150a839b.css.map": "/DOC-CLICK/static/css/main.150a839b.css.map",
+    "main.24d74b36.js.map": "/DOC-CLICK/static/js/main.24d74b36.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.150a839b.css",
+    "static/js/main.24d74b36.js"
+  ]
+}
