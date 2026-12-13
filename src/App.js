@@ -8,7 +8,7 @@ import {
 import { useState } from "react";
 
 const whatsappNumber = "7493921295";
-const whatsappLink = (message) => `https://wa.me/${7493921295}?text=${encodeURIComponent("Hello, I want to more about your services . Could you plese share the details.")}`;
+const whatsappLink = (message) => `https://wa.me/${7493921295}?text=${encodeURIComponent("Hello, I want to more about your services . Could you please share the details.")}`;
 
 const services = [
   { title: "Academic support", label: "01 / STUDY", icon: BookOpen, color: "blue", description: "Polished, submission-ready work for every academic milestone.", items: ["Project Reports", "Dissertation", "Synopsis", "Research Papers", "PPT Presentations", "Assignments"] },
